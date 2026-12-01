@@ -2,10 +2,8 @@
 
 `CTRL + SHIFT + B` - build using tasks.json
 
-`mpirun -n <n> ./<program>.0` - запуск программы `program` с `n` процессами
+`mpirun -n <n> ./<program>.o` - запуск программы `program` с `n` процессами
 
-Варианты запуска `mpi_complex_main.cpp`:
+Пример запуска `mpi_complex_main.cpp` с 100 000 точками и размерностью 10 000:
 
-`mpirun -n 2 ./mpi_complex_main.o 0.000001 100 5 ./input/matrix.txt ./input/vector.txt`
-
-`mpirun -n 2 ./mpi_complex_main.o 0.000001 100 5`
+`mpirun -n 1 ./mpi_complex_main.o 100000 10000`
